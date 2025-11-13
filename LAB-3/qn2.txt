@@ -1,0 +1,9 @@
+Node* insert(Node* node, int key)
+    if(!node) return newNode(key);
+
+    if(key < node->data)
+        node->left = insert(node->left, key);
+    else if(key > node->data)
+        node->right = insert(node->right, key);
+    else 
+        return node;   // duplicate → ignore

@@ -1,0 +1,151 @@
+PS C:\Users\admin\Desktop\Easy_codes_c++> cd "C:\Users\admin\Desktop\Easy_codes_c++\DSA"
+PS C:\Users\admin\Desktop\Easy_codes_c++\DSA> g++ practicum.cpp -o practicum
+>>
+PS C:\Users\admin\Desktop\Easy_codes_c++\DSA> .\practicum
+===== Library Book Management System (Using BST) =====
+
+1. Add New Book
+2. Search Book
+3. Update Availability
+4. Delete Book
+5. Display All Books
+6. Exit
+Enter your choice: 1
+Enter ISBN: 50
+Enter Title: b1
+Enter Author: a1
+Is it available? (1-Yes, 0-No): 1
+Book added successfully!
+
+--- Current Library (In-order Traversal) ---
+ISBN: 50 | Title: b1 | Author: a1 | Status: Available
+
+1. Add New Book
+2. Search Book
+3. Update Availability
+4. Delete Book
+5. Display All Books
+6. Exit
+Enter your choice: 1
+Enter ISBN: 70
+Enter Title: b2 
+Enter Author: a2
+Is it available? (1-Yes, 0-No): 1
+Book added successfully!
+
+--- Current Library (In-order Traversal) ---
+ISBN: 50 | Title: b1 | Author: a1 | Status: Available
+ISBN: 70 | Title: b2 | Author: a2 | Status: Available
+
+1. Add New Book
+2. Search Book
+3. Update Availability
+4. Delete Book
+5. Display All Books
+6. Exit
+Enter your choice: 1
+Enter ISBN: 70
+Enter Title: b3
+Enter Author: a3
+Is it available? (1-Yes, 0-No): 1
+Duplicate ISBN not allowed!
+Book added successfully!
+
+--- Current Library (In-order Traversal) ---
+ISBN: 50 | Title: b1 | Author: a1 | Status: Available
+ISBN: 70 | Title: b2 | Author: a2 | Status: Available
+
+1. Add New Book
+2. Search Book
+3. Update Availability
+4. Delete Book
+5. Display All Books
+6. Exit
+Enter your choice: 1
+Enter ISBN: 20
+Enter Title: b3
+Enter Author: a3
+Is it available? (1-Yes, 0-No): 1
+Book added successfully!
+
+--- Current Library (In-order Traversal) ---
+ISBN: 20 | Title: b3 | Author: a3 | Status: Available
+ISBN: 50 | Title: b1 | Author: a1 | Status: Available
+ISBN: 70 | Title: b2 | Author: a2 | Status: Available
+
+1. Add New Book
+2. Search Book
+3. Update Availability
+4. Delete Book
+5. Display All Books
+6. Exit
+Enter your choice:
+1
+Enter ISBN: 100
+Enter Title: b4
+Enter Author: a4
+Is it available? (1-Yes, 0-No): 0
+Book added successfully!
+
+--- Current Library (In-order Traversal) ---
+ISBN: 20 | Title: b3 | Author: a3 | Status: Available
+ISBN: 50 | Title: b1 | Author: a1 | Status: Available
+ISBN: 70 | Title: b2 | Author: a2 | Status: Available
+ISBN: 100 | Title: b4 | Author: a4 | Status: Issued
+
+1. Add New Book
+2. Search Book
+3. Update Availability
+4. Delete Book
+5. Display All Books
+6. Exit
+Enter your choice: 2
+Enter ISBN to search: 70
+Book Found -> Title: b2, Author: a2, Status: Available
+
+1. Add New Book
+2. Search Book
+3. Update Availability
+4. Delete Book
+5. Display All Books
+6. Exit
+Enter your choice: 3
+Enter ISBN to update: 100
+Enter new status (1-Available, 0-Issued): 0
+Availability updated successfully!
+
+1. Add New Book
+2. Search Book
+3. Update Availability
+4. Delete Book
+5. Display All Books
+6. Exit
+Enter your choice: 4
+Enter ISBN to delete: 70
+Book deleted successfully!
+
+--- Current Library (In-order Traversal) ---
+ISBN: 20 | Title: b3 | Author: a3 | Status: Available
+ISBN: 50 | Title: b1 | Author: a1 | Status: Available
+ISBN: 100 | Title: b4 | Author: a4 | Status: Issued
+
+1. Add New Book
+2. Search Book
+3. Update Availability
+4. Delete Book
+5. Display All Books
+6. Exit
+Enter your choice: 5
+
+--- Library Book Records (In-order Traversal) ---
+ISBN: 20 | Title: b3 | Author: a3 | Status: Available
+ISBN: 50 | Title: b1 | Author: a1 | Status: Available
+ISBN: 100 | Title: b4 | Author: a4 | Status: Issued
+
+1. Add New Book
+2. Search Book
+3. Update Availability
+4. Delete Book
+5. Display All Books
+6. Exit
+Enter your choice:
